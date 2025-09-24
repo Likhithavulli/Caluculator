@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#parent
+{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#caluculator
+{
+padding: 20px;
+background-color: white;
+width: 350px;
+display: flex;
+align-items: center;
+justify-content: center;
+row-gap: 20px;
+flex-direction: column;
+
+
+}
+#buttons
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    row-gap: 10px;
+    column-gap: 20px;
+}
+button{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: none;
+    background-color: rgb(120, 95, 95);
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+button:hover
+{
+    background-color: blue;
+}
+input{
+    height: 45px;
+    width: 300px;
+    border: 1px solid black;
+    outline: none;
+    font-size: 20px;
+    border-radius: 12px;
+    padding-right: 10px;
+    text-align: right;
+
+
+}
+#main
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 20px;
+    justify-content: center;
+   
+
+}
